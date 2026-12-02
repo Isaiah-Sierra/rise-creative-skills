@@ -1,0 +1,11 @@
+{
+  "name": "rise-creative-skills",
+  "owner": { "name": "Rise Church" },
+  "plugins": [
+    {
+      "name": "rise-creative",
+      "source": "./plugins/rise-creative",
+      "description": "Sermon-series key art: 3-5 distinct options from a title and a sentence."
+    }
+  ]
+}
